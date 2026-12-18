@@ -1,0 +1,11 @@
+# What if AI agents become the web’s main readers?
+
+I’m exploring a service that AI assistants could visit on our behalf. What would make them come back? Who would supply the information? How would they know which facts are still true?
+
+This journal follows the idea as I talk it through with an AI assistant. I’m keeping the early questions and suggestions here so readers can see how my thinking changes over time.
+
+## Entries
+
+1. [Where AI Agents Go for Information](001-where-ai-agents-go-for-information.md) — Could people use a service every day without ever visiting it?
+2. [Who Supplies the Data?](002-who-supplies-the-data.md) — I started with collecting information from the web. Where might business owners and other agents fit in?
+3. [Does It All Have to Be JSON?](003-does-it-all-have-to-be-json.md) — One API announcement, three areas of interest, and a choice about how agents should receive information.

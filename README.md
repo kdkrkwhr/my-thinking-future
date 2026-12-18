@@ -1,0 +1,33 @@
+# What if AI agents read the web for us?
+
+I want to build a place people might rely on every day without ever visiting it. Their AI assistants would come here to look things up, check what changed, and bring back answers they can explain.
+
+This is my public notebook for that idea. I’m writing it as I work through the questions with an AI assistant. The service is still a proposal.
+
+## One question I want an agent to answer
+
+> I saw a headline saying the API limit doubled. Can my app send 90 requests a minute on the free plan today?
+
+Imagine it’s Friday. The company announced the change this morning. Its documentation still says 60 requests per minute. The small print in the announcement says the new limit starts on Monday.
+
+The answer is **no, not yet**. An assistant that finds both numbers still needs to know which plan they apply to, when each takes effect, and where to check the details.
+
+That example brings together the three areas I want to explore first, all with equal priority.
+
+| Area | What the agent needs to know |
+| --- | --- |
+| Developer documentation and APIs | Which rule applies to this request? |
+| News, trends, and live events | What changed, when was it announced, and when does it take effect? |
+| Companies, services, and software | Which product and plan does the change affect? |
+
+The longer-term question is how far the same approach can travel across other subjects.
+
+## Read the journal
+
+| Entry | Question |
+| --- | --- |
+| [001 · Where AI Agents Go for Information](project-journal/001-where-ai-agents-go-for-information.md) | Why would an assistant come back? |
+| [002 · Who Supplies the Data?](project-journal/002-who-supplies-the-data.md) | What could we collect ourselves, and what could others contribute? |
+| [003 · Does It All Have to Be JSON?](project-journal/003-does-it-all-have-to-be-json.md) | How should an agent read an explanation, compare facts, or follow changes? |
+
+I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)
