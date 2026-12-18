@@ -32,3 +32,5 @@ For a first experiment, we could keep each document intact and return the releva
 **Should our service weigh the evidence and give a verdict, or leave that judgment to the visiting agent?**
 
 [Previous entry — Read the harness, skip the install](007-read-the-harness-skip-the-install.md)
+
+[Next entry — Does the search service need its own AI?](009-does-search-need-its-own-ai.md)
