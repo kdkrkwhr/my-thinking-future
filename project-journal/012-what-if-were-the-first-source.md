@@ -35,3 +35,5 @@ We could share the inputs, model version, responses, amount of text read, and nu
 If a developer found those results useful, what would make it worth their time to share a run of their own?
 
 [Previous entry — This page has changed](011-this-page-has-changed.md)
+
+[Next entry — Hey, is this you?](013-hey-is-this-you.md)
