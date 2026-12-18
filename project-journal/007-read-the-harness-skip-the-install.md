@@ -27,3 +27,5 @@ Even if we never offer a single harness, this example gives us a useful design q
 One possibility is to give the announcement its own address, link the ten reports to it, and keep evidence of actual availability separate. Then an agent can follow the story as it changes.
 
 [Previous entry — Could an agent look up a skill?](006-could-an-agent-look-up-a-skill.md)
+
+[Next entry — What should an agent get back?](008-what-should-an-agent-get-back.md)

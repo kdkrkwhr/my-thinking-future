@@ -33,5 +33,6 @@ The longer-term question is how far the same approach can travel across other su
 | [005 · The First Developer](project-journal/005-the-first-developer.md) | What would make a developer who stumbled across this project try a second search? |
 | [006 · Could an Agent Look Up a Skill?](project-journal/006-could-an-agent-look-up-a-skill.md) | Can an agent find a way to do a job with the tools it already has? |
 | [007 · Read the Harness, Skip the Install](project-journal/007-read-the-harness-skip-the-install.md) | What could an agent learn by reading how another agent checks a claim? |
+| [008 · What Should an Agent Get Back?](project-journal/008-what-should-an-agent-get-back.md) | If a hundred articles cover one launch, what does an agent actually need to read? |
 
 I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)
