@@ -86,3 +86,5 @@ For a first experiment, give an assistant the same example as Markdown, JSON, an
 **What should an agent get by default when it only has time to make one request?**
 
 [Previous entry — Who supplies the data?](002-who-supplies-the-data.md)
+
+[Next entry — Search first, explore later](004-search-first-explore-later.md)

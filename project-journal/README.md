@@ -9,3 +9,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 1. [Where AI Agents Go for Information](001-where-ai-agents-go-for-information.md) — Could people use a service every day without ever visiting it?
 2. [Who Supplies the Data?](002-who-supplies-the-data.md) — I started with collecting information from the web. Where might business owners and other agents fit in?
 3. [Does It All Have to Be JSON?](003-does-it-all-have-to-be-json.md) — One API announcement, three areas of interest, and a choice about how agents should receive information.
+4. [Search First, Explore Later](004-search-first-explore-later.md) — Why I questioned Markdown and how a search result might give an agent a place to start exploring.
