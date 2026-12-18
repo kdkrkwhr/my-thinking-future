@@ -33,3 +33,5 @@ This is a proposed demo. We still need a real example to try.
 **When did you last read a release announcement and wonder whether it affected your own code?**
 
 [Previous entry — Search first, explore later](004-search-first-explore-later.md)
+
+[Next entry — Could an agent look up a skill?](006-could-an-agent-look-up-a-skill.md)
