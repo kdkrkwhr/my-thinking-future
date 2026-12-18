@@ -43,3 +43,5 @@ We could try a small JSON result for the facts and offer Markdown when the assis
 **Who should get to try that first search, and how would they reach it?**
 
 [Previous entry — Does it all have to be JSON?](003-does-it-all-have-to-be-json.md)
+
+[Next entry — The first developer](005-the-first-developer.md)

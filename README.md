@@ -30,5 +30,6 @@ The longer-term question is how far the same approach can travel across other su
 | [002 · Who Supplies the Data?](project-journal/002-who-supplies-the-data.md) | What could we collect ourselves, and what could others contribute? |
 | [003 · Does It All Have to Be JSON?](project-journal/003-does-it-all-have-to-be-json.md) | How should an agent read an explanation, compare facts, or follow changes? |
 | [004 · Search First, Explore Later](project-journal/004-search-first-explore-later.md) | What would let an agent follow a lead without having to search again? |
+| [005 · The First Developer](project-journal/005-the-first-developer.md) | What would make a developer who stumbled across this project try a second search? |
 
 I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)
