@@ -40,3 +40,5 @@ Give the same assistant the same question twice, once with full documents and on
 If the shorter version hides a condition that changes the answer, we’ve learned which context to keep with every excerpt.
 
 [Previous entry — What should an agent get back?](008-what-should-an-agent-get-back.md)
+
+[Next entry — One agent collects, another searches](010-one-agent-collects-another-searches.md)

@@ -15,3 +15,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 7. [Read the Harness, Skip the Install](007-read-the-harness-skip-the-install.md) — A side idea about looking up how another agent works, then returning to the question of how to connect sources.
 8. [What Should an Agent Get Back?](008-what-should-an-agent-get-back.md) — My original idea sounded a lot like ETL. A question about LLM Wiki helped us separate how we collect information from what an agent receives.
 9. [Does the Search Service Need Its Own AI?](009-does-search-need-its-own-ai.md) — I decided to leave interpretation to the visiting agent. We explored how its harness could shape what search returns.
+10. [One Agent Collects, Another Searches](010-one-agent-collects-another-searches.md) — I clarified who gathers the data and asked why discovery, guidance, and tailored results would need separate calls.

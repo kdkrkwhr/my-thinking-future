@@ -35,5 +35,6 @@ The longer-term question is how far the same approach can travel across other su
 | [007 · Read the Harness, Skip the Install](project-journal/007-read-the-harness-skip-the-install.md) | What could an agent learn by reading how another agent checks a claim? |
 | [008 · What Should an Agent Get Back?](project-journal/008-what-should-an-agent-get-back.md) | If a hundred articles cover one launch, what does an agent actually need to read? |
 | [009 · Does the Search Service Need Its Own AI?](project-journal/009-does-search-need-its-own-ai.md) | How can the same evidence help an agent with one search and an agent that can keep exploring? |
+| [010 · One Agent Collects, Another Searches](project-journal/010-one-agent-collects-another-searches.md) | What could the first agent leave behind to save the next one a search? |
 
 I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)
