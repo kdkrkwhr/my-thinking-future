@@ -44,3 +44,5 @@ For this experiment, the service would only need the task description and a list
 **Would I want my agent to bring back a skill it can use, or would I send the task to a service that runs it for me?**
 
 [Previous entry — The first developer](005-the-first-developer.md)
+
+[Next entry — Read the harness, skip the install](007-read-the-harness-skip-the-install.md)

@@ -12,3 +12,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 4. [Search First, Explore Later](004-search-first-explore-later.md) — Why I questioned Markdown and how a search result might give an agent a place to start exploring.
 5. [The First Developer](005-the-first-developer.md) — Why I’d start with developers and what happens when we follow a relationship in both directions.
 6. [Could an Agent Look Up a Skill?](006-could-an-agent-look-up-a-skill.md) — An interest in AI trends led to an idea for an API. This journal gave us a way to test it.
+7. [Read the Harness, Skip the Install](007-read-the-harness-skip-the-install.md) — A side idea about looking up how another agent works, then returning to the question of how to connect sources.
