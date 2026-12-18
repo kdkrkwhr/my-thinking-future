@@ -19,3 +19,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 11. [This Page Has Changed](011-this-page-has-changed.md) — Our agents will collect on a schedule. We explored how visitors could help us find changes without having to fit their material into a form.
 12. [What If We’re the First Source?](012-what-if-were-the-first-source.md) — I want to welcome original contributions. One of our own design questions could give us a first dataset.
 13. [Hey, Is This You?](013-hey-is-this-you.md) — What the thrill of spotting a friend on TV might tell us about why developers share their work.
+14. [What Grew From My Idea?](014-what-grew-from-my-idea.md) — I’d want a contributor profile even if I didn’t write code. I’d want to see how I helped shape a trend.

@@ -29,3 +29,5 @@ We can give an assistant what it needs to cite a contribution. The assistant sti
 What would make you want to publish a second experiment here? A friend recognizing your handle in an answer, a stranger telling you how your work helped them, or something else entirely?
 
 [Previous entry — What if we’re the first source?](012-what-if-were-the-first-source.md)
+
+[Next entry — What grew from my idea?](014-what-grew-from-my-idea.md)

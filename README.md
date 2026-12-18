@@ -39,5 +39,6 @@ The longer-term question is how far the same approach can travel across other su
 | [011 · This Page Has Changed](project-journal/011-this-page-has-changed.md) | Could an outside agent help us spot a change while we keep control of what enters search? |
 | [012 · What If We’re the First Source?](project-journal/012-what-if-were-the-first-source.md) | What would make an agent return after the original data has spread across the web? |
 | [013 · Hey, Is This You?](project-journal/013-hey-is-this-you.md) | What would it feel like if a friend spotted your work in an AI answer? |
+| [014 · What Grew From My Idea?](project-journal/014-what-grew-from-my-idea.md) | Could a single observation become a practice other people adopt and improve? |
 
 I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)
