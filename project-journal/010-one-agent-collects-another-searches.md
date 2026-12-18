@@ -42,3 +42,5 @@ Give two agents the same source material and the same question. One gets plain e
 If the heading alone does the job, we can leave out the note.
 
 [Previous entry — Does the search service need its own AI?](009-does-search-need-its-own-ai.md)
+
+[Next entry — This page has changed](011-this-page-has-changed.md)
