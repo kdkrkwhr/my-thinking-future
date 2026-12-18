@@ -37,5 +37,6 @@ The longer-term question is how far the same approach can travel across other su
 | [009 · Does the Search Service Need Its Own AI?](project-journal/009-does-search-need-its-own-ai.md) | How can the same evidence help an agent with one search and an agent that can keep exploring? |
 | [010 · One Agent Collects, Another Searches](project-journal/010-one-agent-collects-another-searches.md) | What could the first agent leave behind to save the next one a search? |
 | [011 · This Page Has Changed](project-journal/011-this-page-has-changed.md) | Could an outside agent help us spot a change while we keep control of what enters search? |
+| [012 · What If We’re the First Source?](project-journal/012-what-if-were-the-first-source.md) | What would make an agent return after the original data has spread across the web? |
 
 I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)

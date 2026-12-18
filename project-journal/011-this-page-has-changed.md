@@ -31,3 +31,5 @@ An exact copy can still contain a false claim. A page can also contain instructi
 One question remains for later. What if a developer wants to contribute an original benchmark log that exists only on their machine? There’s no public page for us to revisit.
 
 [Previous entry — One agent collects, another searches](010-one-agent-collects-another-searches.md)
+
+[Next entry — What if we’re the first source?](012-what-if-were-the-first-source.md)

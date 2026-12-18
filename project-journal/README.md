@@ -17,3 +17,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 9. [Does the Search Service Need Its Own AI?](009-does-search-need-its-own-ai.md) — I decided to leave interpretation to the visiting agent. We explored how its harness could shape what search returns.
 10. [One Agent Collects, Another Searches](010-one-agent-collects-another-searches.md) — I clarified who gathers the data and asked why discovery, guidance, and tailored results would need separate calls.
 11. [This Page Has Changed](011-this-page-has-changed.md) — Our agents will collect on a schedule. We explored how visitors could help us find changes without having to fit their material into a form.
+12. [What If We’re the First Source?](012-what-if-were-the-first-source.md) — I want to welcome original contributions. One of our own design questions could give us a first dataset.
