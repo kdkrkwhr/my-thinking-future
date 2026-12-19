@@ -8,6 +8,8 @@ I think AI agents may soon do most of the reading on the web. People will still 
 
 I want to build a place those assistants can go for information. Could it become a service people rely on every day without ever visiting it themselves?
 
+*On December 19, I wrote about [the change in my own habits that gave me this idea](016-why-i-browse-less.md).*
+
 ## A request we imagined
 
 > Find me a meeting room in Seoul for six people tomorrow. We need parking and video conferencing equipment. Keep it under ₩30,000 an hour.

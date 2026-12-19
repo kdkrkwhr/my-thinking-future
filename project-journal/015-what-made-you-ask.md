@@ -31,3 +31,5 @@ My assistant suggested keeping the original note in the author’s own words and
 [Entry 001](001-where-ai-agents-go-for-information.md) opens with my belief that AI agents may soon do most of the reading on the web. That’s where the journal begins. What first made me think so?
 
 [Previous entry — What grew from my idea?](014-what-grew-from-my-idea.md)
+
+[Next entry — Why I browse less](016-why-i-browse-less.md)

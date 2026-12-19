@@ -4,6 +4,8 @@ I want to build a place people might rely on every day without ever visiting it.
 
 This is my public notebook for that idea. I’m writing it as I work through the questions with an AI assistant. The service is still a proposal.
 
+I used to build systems to keep up with information I needed regularly. Now an agent often does that work for me. [That change in my own habits is where this project began.](project-journal/016-why-i-browse-less.md)
+
 ## One question I want an agent to answer
 
 > I saw a headline saying the API limit doubled. Can my app send 90 requests a minute on the free plan today?
@@ -41,5 +43,6 @@ The longer-term question is how far the same approach can travel across other su
 | [013 · Hey, Is This You?](project-journal/013-hey-is-this-you.md) | What would it feel like if a friend spotted your work in an AI answer? |
 | [014 · What Grew From My Idea?](project-journal/014-what-grew-from-my-idea.md) | Could a single observation become a practice other people adopt and improve? |
 | [015 · What Made You Ask?](project-journal/015-what-made-you-ask.md) | Can an unfinished idea help someone who recognizes the problem that started it? |
+| [016 · Why I Browse Less](project-journal/016-why-i-browse-less.md) | What happens when an agent takes over the searches I used to repeat? |
 
 I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)
