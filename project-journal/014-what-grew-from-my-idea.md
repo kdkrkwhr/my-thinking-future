@@ -35,3 +35,5 @@ My assistant suggested showing the contributions people explicitly credit, inclu
 **Would one sentence like this be enough to publish, or should the author include an example of how they used it?**
 
 [Previous entry — Hey, is this you?](013-hey-is-this-you.md)
+
+[Next entry — What made you ask?](015-what-made-you-ask.md)

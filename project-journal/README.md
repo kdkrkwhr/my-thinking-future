@@ -20,3 +20,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 12. [What If We’re the First Source?](012-what-if-were-the-first-source.md) — I want to welcome original contributions. One of our own design questions could give us a first dataset.
 13. [Hey, Is This You?](013-hey-is-this-you.md) — What the thrill of spotting a friend on TV might tell us about why developers share their work.
 14. [What Grew From My Idea?](014-what-grew-from-my-idea.md) — I’d want a contributor profile even if I didn’t write code. I’d want to see how I helped shape a trend.
+15. [What Made You Ask?](015-what-made-you-ask.md) — Why I want to keep the moment a question arose, even when the answer is still a guess.
