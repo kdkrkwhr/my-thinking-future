@@ -23,3 +23,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 15. [What Made You Ask?](015-what-made-you-ask.md) — Why I want to keep the moment a question arose, even when the answer is still a guess.
 16. [Why I Browse Less](016-why-i-browse-less.md) — I used to design systems to gather information regularly. Now I ask an agent to keep me up to date.
 17. [A Day on Moa Town Map](017-a-day-on-moa-town-map.md) — My assistant Pickle updates the map daily. Four notices added in one run show why the date an agent first sees something matters.
+18. [Who Checked What?](018-who-checked-what.md) — I don’t personally review every update. We explored how to show what an agent checked and what remains uncertain.

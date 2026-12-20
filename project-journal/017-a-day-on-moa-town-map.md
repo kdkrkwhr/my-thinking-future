@@ -33,3 +33,5 @@ We could test that idea by replaying the December 19 and 20 versions. The agent 
 That’s a concrete question for the service we’re designing. Can one agent benefit from Pickle’s daily work without repeating the same searches?
 
 [Previous entry — Why I browse less](016-why-i-browse-less.md)
+
+[Next entry — Who checked what?](018-who-checked-what.md)
