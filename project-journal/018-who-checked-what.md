@@ -23,3 +23,5 @@ The more important design choice is what happens while that request sits unanswe
 That’s a proposal for our future service. I’d like to see how useful it would be on a day when I have no time to open the review list.
 
 [Previous entry — A day on Moa Town Map](017-a-day-on-moa-town-map.md)
+
+[Next entry — Did it actually rain?](019-did-it-actually-rain.md)
