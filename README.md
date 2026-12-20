@@ -44,5 +44,6 @@ The longer-term question is how far the same approach can travel across other su
 | [014 · What Grew From My Idea?](project-journal/014-what-grew-from-my-idea.md) | Could a single observation become a practice other people adopt and improve? |
 | [015 · What Made You Ask?](project-journal/015-what-made-you-ask.md) | Can an unfinished idea help someone who recognizes the problem that started it? |
 | [016 · Why I Browse Less](project-journal/016-why-i-browse-less.md) | What happens when an agent takes over the searches I used to repeat? |
+| [017 · A Day on Moa Town Map](project-journal/017-a-day-on-moa-town-map.md) | Why would a search by publication date miss all four notices added today? |
 
 I’d love to hear about a question your assistant got wrong even though the answer was somewhere on the web. [Share an example in an issue.](https://github.com/kdkrkwhr/my-thinking-future/issues)

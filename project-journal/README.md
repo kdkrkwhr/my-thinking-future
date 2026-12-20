@@ -22,3 +22,4 @@ This journal follows the idea as I talk it through with an AI assistant. I’m k
 14. [What Grew From My Idea?](014-what-grew-from-my-idea.md) — I’d want a contributor profile even if I didn’t write code. I’d want to see how I helped shape a trend.
 15. [What Made You Ask?](015-what-made-you-ask.md) — Why I want to keep the moment a question arose, even when the answer is still a guess.
 16. [Why I Browse Less](016-why-i-browse-less.md) — I used to design systems to gather information regularly. Now I ask an agent to keep me up to date.
+17. [A Day on Moa Town Map](017-a-day-on-moa-town-map.md) — My assistant Pickle updates the map daily. Four notices added in one run show why the date an agent first sees something matters.

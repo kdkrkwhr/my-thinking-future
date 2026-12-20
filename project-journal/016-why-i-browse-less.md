@@ -26,3 +26,5 @@ Our service could give the agent the new passage, its source, and the time we la
 That’s a possible first test for the search service. Can we save an agent a repeat visit without giving it false confidence about how current the information is?
 
 [Previous entry — What made you ask?](015-what-made-you-ask.md)
+
+[Next entry — A day on Moa Town Map](017-a-day-on-moa-town-map.md)
